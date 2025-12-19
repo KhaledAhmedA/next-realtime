@@ -1,0 +1,27 @@
+# Tasks Module
+nest generate module tasks
+nest generate controller tasks
+nest generate service tasks
+nest generate dto tasks/create-task
+
+# Boards Module
+nest generate module boards
+nest generate controller boards
+nest generate service boards
+nest generate dto boards/create-board
+
+# Upload Module
+nest generate module upload
+nest generate controller upload
+nest generate service upload
+
+# Socket Module & Gateways
+nest generate module socket
+nest generate gateway socket
+nest generate gateway events --no-spec
+
+# Manually create schema and utility files
+touch src/tasks/task.schema.ts
+touch src/boards/board.schema.ts
+touch src/socket-io.adapter.ts
+mkdir -p src/utils && touch src/utils/connectDB.ts
